@@ -12,10 +12,11 @@ jobs:
       - uses: actions/checkout@v4
       - name: Arrange files
         run: |
-          mkdir -p app/src/main/java/com/m3uplayer/app
+          mkdir -p app/src/main/java/com/m3uplayer/app app/src/main/res/drawable
           mv app-build.gradle.kts app/build.gradle.kts
           mv AndroidManifest.xml app/src/main/AndroidManifest.xml
           mv MainActivity.kt app/src/main/java/com/m3uplayer/app/MainActivity.kt
+          mv ic_launcher.xml app/src/main/res/drawable/ic_launcher.xml
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
